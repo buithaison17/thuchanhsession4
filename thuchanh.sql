@@ -61,6 +61,4 @@ delete from courses
 where courseId = 1;
 -- Do bảng Enrollment đang có khóa ngoại tham chiếu đến Courses nên không thể xóa 
 
-show create table enrollment;
-
 select * from enrollment;
